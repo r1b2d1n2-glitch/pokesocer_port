@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1210">
+  <meta name="description" content="PokéSoccer Offline, edición comunitaria de escritorio del mánager de fútbol Pokémon.">
+  <title>PokéSoccer Offline</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="releases.js"></script>
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <a class="skip" href="#principal" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+  <header class="top">
+    <div class="shell bar">
+      <a class="brand" href="#" aria-label="PokéSoccer Offline">
+        <img src="icon.svg" alt="" width="34" height="34">
+        <span>POKÉSOCCER<span class="brand-second">OFFLINE</span></span>
+      </a>
+      <nav aria-label="Principal">
+        <a href="#galeria" data-es="El juego" data-en="The game">El juego</a>
+        <a href="#downloads" data-es="Descargas" data-en="Downloads">Descargas</a>
+        <a href="#install" data-es="Ayuda" data-en="Help">Ayuda</a>
+      </nav>
+      <button id="language" type="button" aria-label="Read in English">EN</button>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+  <main id="principal">
+    <section class="hero" aria-labelledby="title">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <h1 id="title"><span data-es="El partido" data-en="The game's">El partido</span><em data-es="es tuyo." data-en="yours.">es tuyo.</em></h1>
+          <p data-es="Crea tu club, decide el once y juega la liga en la edición de escritorio de PokéSoccer. Tu temporada continúa sin conexión." data-en="Build your club, pick the starting eleven and play the league in the desktop edition of PokéSoccer. Your season plays offline.">Crea tu club, decide el once y juega la liga en la edición de escritorio de PokéSoccer. Tu temporada continúa sin conexión.</p>
+          <div class="actions">
+            <a class="button" href="#downloads"><span data-es="Ver descargas" data-en="View downloads">Ver descargas</span><span aria-hidden="true">↓</span></a>
+            <a class="quiet" href="#galeria" data-es="Ver el juego" data-en="See the game">Ver el juego</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="media/captura-partido.webp" alt="Partido en PokéSoccer con jugadores de ambos equipos sobre el campo" width="1280" height="720" fetchpriority="high">
+          <figcaption data-es="Captura del partido en PokéSoccer" data-en="In-game match screenshot">Captura del partido en PokéSoccer</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="shell section" id="galeria" aria-labelledby="gallery-title">
+      <div class="section-head reveal">
+        <h2 id="gallery-title" data-es="En el campo y fuera de él" data-en="On and off the pitch">En el campo y fuera de él</h2>
+        <p data-es="Tres vistas del juego original. Puedes ampliar cada captura." data-en="Three views of the original game. Open any screenshot to see it in full.">Tres vistas del juego original. Puedes ampliar cada captura.</p>
+      </div>
+      <div class="gallery">
+        <a class="shot reveal" href="media/captura-formacion.webp">
+          <div class="shot-picture"><img src="media/captura-formacion.webp" alt="" loading="lazy" width="1280" height="720"></div>
+          <div class="shot-caption"><strong data-es="Formación" data-en="Formation">Formación</strong><span aria-hidden="true">↗</span></div>
+        </a>
+        <a class="shot reveal" href="media/captura-inicio.webp">
+          <div class="shot-picture"><img src="media/captura-inicio.webp" alt="" loading="lazy" width="1280" height="720"></div>
+          <div class="shot-caption"><strong data-es="Gestión del club" data-en="Club management">Gestión del club</strong><span aria-hidden="true">↗</span></div>
+        </a>
+        <a class="shot reveal" href="media/captura-choque.webp">
+          <div class="shot-picture"><img src="media/captura-choque.webp" alt="" loading="lazy" width="1280" height="720"></div>
+          <div class="shot-caption"><strong data-es="Choques en el partido" data-en="On-pitch clashes">Choques en el partido</strong><span aria-hidden="true">↗</span></div>
+        </a>
+      </div>
+    </section>
+    <section class="downloads section" id="downloads" aria-labelledby="downloads-title">
+      <div class="shell download-layout">
+        <div class="section-head reveal">
+          <h2 id="downloads-title" data-es="Elige tu plataforma" data-en="Choose your platform">Elige tu plataforma</h2>
+          <p data-es="Los paquetes autónomos llevan el juego incluido. Abre la app y elige Jugar como invitado." data-en="Standalone packages include the game. Open the app and choose Play as guest.">Los paquetes autónomos llevan el juego incluido. Abre la app y elige Jugar como invitado.</p>
+          <div class="platform-strip" aria-label="Windows, Linux y macOS"><span>Windows</span><span>Linux</span><span>macOS</span></div>
+        </div>
+        <div class="release-box reveal">
+          <p id="release-status" role="status" aria-live="polite"></p>
+          <noscript><p>Consulta las versiones en GitHub para ver si hay paquetes disponibles.</p></noscript>
+          <ul id="files"></ul>
+          <details id="release-notes" hidden><summary data-es="Registro de cambios" data-en="Release notes">Registro de cambios</summary><div id="changes"></div></details>
+        </div>
+      </div>
+    </section>
+    <section class="shell section help" id="install" aria-labelledby="help-title">
+      <div class="section-head reveal">
+        <h2 id="help-title" data-es="Antes de jugar" data-en="Before you play">Antes de jugar</h2>
+      </div>
+      <div class="reveal">
+        <details><summary data-es="¿Necesito internet?" data-en="Do I need internet?">¿Necesito internet?</summary><p data-es="La carrera de mánager se juega sin conexión. Flatpak puede descargar su runtime al instalarse por primera vez." data-en="Manager Career plays offline. Flatpak may download its runtime during first-time installation.">La carrera de mánager se juega sin conexión. Flatpak puede descargar su runtime al instalarse por primera vez.</p></details>
+        <details><summary data-es="¿Dónde se guarda mi partida?" data-en="Where is my save stored?">¿Dónde se guarda mi partida?</summary><p data-es="Tu partida de invitado se queda en el perfil local de la aplicación." data-en="Your guest save stays in the app’s local profile.">Tu partida de invitado se queda en el perfil local de la aplicación.</p></details>
+        <details><summary data-es="¿Puedo jugar con mando?" data-en="Can I play with a controller?">¿Puedo jugar con mando?</summary><p data-es="La edición de escritorio utiliza los controles de ratón y teclado del juego original." data-en="The desktop edition uses the original game’s mouse and keyboard controls.">La edición de escritorio utiliza los controles de ratón y teclado del juego original.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="shell foot">
+    <p data-es="Edición comunitaria gratuita y no oficial. Juego y capturas originales de Barril MC y JPTER78." data-en="Free, unofficial community edition. Original game and screenshots by Barril MC and JPTER78.">Edición comunitaria gratuita y no oficial. Juego y capturas originales de Barril MC y JPTER78.</p>
+    <a href="https://pokesoccer.com/" data-es="Juego original ↗" data-en="Original game ↗">Juego original ↗</a>
+    <span id="stars"></span>
+  </footer>
+  <dialog id="gallery-dialog" aria-labelledby="photo-title">
+    <form method="dialog"><button class="close" value="close" aria-label="Cerrar / Close">×</button></form>
+    <img id="photo" alt="">
+    <div class="dialog-controls">
+      <button type="button" id="previous" aria-label="Anterior / Previous">←</button>
+      <strong id="photo-title" aria-live="polite"></strong>
+      <button type="button" id="next" aria-label="Siguiente / Next">→</button>
+    </div>
+  </dialog>
+</body>
+</html>

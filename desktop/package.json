@@ -1,0 +1,25 @@
+{
+  "name": "pokessocer-offline",
+  "version": "0.1.0",
+  "description": "Edición de escritorio de PokéSoccer para un jugador sin conexión.",
+  "author": "PokéSoccer Launcher contributors",
+  "license": "MIT",
+  "main": "main.cjs",
+  "private": true,
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "io.github.pokessocer.desktop",
+    "productName": "PokeSoccer Offline",
+    "files": ["main.cjs", "package.json"],
+    "extraResources": [{ "from": "bundle", "to": "game" }],
+    "artifactName": "PokeSSoccer-${os}-${arch}.${ext}",
+    "linux": { "target": ["AppImage"], "category": "Game" },
+    "win": { "target": ["nsis", "portable"] },
+    "nsis": { "oneClick": false, "createDesktopShortcut": true, "artifactName": "PokeSSoccer-Windows-Setup-${arch}.${ext}" },
+    "portable": { "artifactName": "PokeSSoccer-Windows-Portable-${arch}.${ext}" },
+    "mac": { "target": ["dmg"], "category": "public.app-category.sports-games", "identity": null }
+  }
+}

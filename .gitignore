@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+/build/
+dist/
+*.spec
+*.AppImage
+*.dmg
+*.exe
+*.zip
+*.flatpak
+desktop/bundle/
+desktop/node_modules/
+desktop/dist*/
