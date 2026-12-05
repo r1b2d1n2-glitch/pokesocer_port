@@ -1,5 +1,11 @@
 # Registro de cambios
 
+## 1.0.0
+
+- Android adapta el marcador, el menú y los paneles de partido al modo horizontal.
+- Escritorio añade modos de ventana, zoom, silencio y efectos reducidos con preferencias persistentes.
+- Los cambios de pantalla conservan el perfil de guardado y la jugabilidad original.
+
 ## En preparación
 
 - Importación local de un ZIP de PokéSoccer con comprobaciones de rutas, formato y tamaño.

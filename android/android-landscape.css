@@ -1,0 +1,90 @@
+/* Compact Android layout for a short landscape viewport. */
+@media (orientation: landscape) and (max-height: 540px) {
+  body { padding-bottom: 76px; }
+
+  body > header { padding: 5px 10px 3px; }
+  body > header .top { gap: 7px; flex-wrap: wrap; }
+  body > header .hud { gap: 6px; flex-wrap: wrap; }
+  body > header .hud .iconbtn { min-width: 44px; min-height: 44px; }
+  .screen { padding: 10px 12px 20px; }
+
+  body > nav { inset: auto 0 0; transform: none; width: auto; max-width: none; }
+  body > nav .in {
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin: 0;
+    padding: 3px 6px 5px;
+    background: linear-gradient(180deg, #463a78, #352a62);
+  }
+  body > nav .grp { flex: 0 0 auto; padding: 0 3px; }
+  body > nav button {
+    flex: 0 0 auto;
+    width: 58px;
+    min-height: 48px;
+    padding: 3px 2px;
+    font-size: 11px;
+  }
+  body > nav button[aria-current=page] { transform: none; }
+  body > nav button .ic { width: 23px; height: 23px; }
+
+  #psLogin, #psSlots { padding-block: 12px; }
+  #psLogin h1, #psSlots h1 { font-size: clamp(29px, 8dvh, 46px); }
+  #psLogin .lgBox { padding: 12px 16px; gap: 6px; }
+  #psSlots .sub { margin-bottom: 12px; }
+
+  #pitch { height: clamp(360px, 78dvh, 520px); }
+  #s-squad .squad { gap: 12px; }
+
+  .jg, .jg canvas#jgC { width: 100%; height: 100%; }
+  .jg .jgTop {
+    top: 5px;
+    left: 7px;
+    width: calc(100% - 180px);
+    transform: none;
+  }
+  .jg .jgTeam { min-width: 0; padding: 3px 5px 8px; }
+  .jg .jgTeam .jgCr { display: none; }
+  .jg .jgTeam b { font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .jg .jgScore { min-width: 74px; padding: 2px 6px; }
+  .jg .jgScore span { font-size: 25px; }
+  .jg .jgScore small { font-size: 13px; }
+  .jg .jgBtns { top: 6px; right: 7px; gap: 5px; }
+  .jg .jgB, .jg .jgZoom .jgB { width: 44px; height: 44px; min-width: 44px; min-height: 44px; }
+  .jg .jgZoom { top: 57px; right: 7px; gap: 5px; }
+  .jg .jgMsg { top: 59px; max-width: 56vw; font-size: 15px; }
+  .jg .jgCard { left: 8px; bottom: 8px; max-width: 38vw; padding: 4px 8px 4px 15px; gap: 7px; }
+  .jg .jgCard img { width: 34px; height: 34px; }
+  .jg .jgCard b { font-size: 16px; }
+  .jg .jgShoot { right: 9px; bottom: 9px; width: 78px; height: 58px; font-size: 19px; }
+  .jg #jgMap {
+    top: auto;
+    right: auto;
+    bottom: 7px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(112px, 16vw);
+    height: auto;
+    pointer-events: none;
+  }
+
+  .jg .jgModal {
+    place-items: start center;
+    padding: 7px;
+    overflow: auto;
+  }
+  .jg .jgModal .jgMb {
+    width: min(680px, 100%);
+    max-height: calc(100dvh - 14px);
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    padding: 10px 12px;
+  }
+  .jg .jgModal .jgMb h2 { font-size: clamp(22px, 7dvh, 31px); margin-bottom: 8px; }
+  .jg .jgModal.intro .jgRow { bottom: 0; margin: 6px 0 0; padding: 5px 0 2px; }
+  .jg .jgModal.intro .jgRow .btn, .jg .jgPan button { min-height: 44px; }
+  .jg .jgPanW { padding: 6px; }
+  .jg .jgPan { max-height: calc(100dvh - 12px); overflow: auto; }
+  .ov, .sheet { padding: 8px; }
+  .ov .ovin, .sheet .pan { max-height: calc(100dvh - 16px); overflow: auto; }
+}

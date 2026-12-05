@@ -3,7 +3,6 @@ on:
   pull_request:
   push:
     branches: [main]
-    tags: ['v*.*.*']
   workflow_dispatch:
 permissions:
   contents: read
@@ -65,21 +64,3 @@ jobs:
           name: package-${{ matrix.format }}
           path: dist/PokeSSoccer-*
           if-no-files-found: error
-  release:
-    if: github.ref_type == 'tag'
-    needs: package
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
-    steps:
-      - uses: actions/download-artifact@v4
-        with:
-          path: release
-          merge-multiple: true
-      - name: Publish verified build artifacts
-        env:
-          GH_TOKEN: ${{ github.token }}
-        working-directory: release
-        run: |
-          sha256sum PokeSSoccer-* > SHA256SUMS.txt
-          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes --draft PokeSSoccer-* SHA256SUMS.txt
