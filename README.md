@@ -32,10 +32,10 @@ Los paquetes incluyen el entorno de ejecución. La carrera de mánager se juega 
 
 ## Estado del proyecto
 
-El repositorio está en preparación. Los paquetes están disponibles en [GitHub Releases v1.0.0](https://github.com/r1b2d1n2-glitch/pokessocer_port/releases/tag/v1.0.0). La web del proyecto queda pendiente de publicación.
+Consulta la [web del proyecto](https://r1b2d1n2-glitch.github.io/pokesocer_port/) y descarga los paquetes en [GitHub Releases v1.0.0](https://github.com/r1b2d1n2-glitch/pokesocer_port/releases/tag/v1.0.0).
 
 ## Créditos
 
-Proyecto comunitario gratuito y no oficial. El juego original y sus capturas son de Barril MC y JPTER78. Pokémon y sus personajes pertenecen a sus respectivos titulares.
+Proyecto comunitario gratuito y no oficial. El juego original y sus capturas son de **Barril MC** y **JPTER78**. Pokémon y sus personajes pertenecen a sus respectivos titulares.
 
-[Web del juego original](https://pokesoccer.com/)
+[Juego original](https://pokesoccer.com/) · [Barril MC](https://www.youtube.com/@barrilmc) · [JPTER78](https://www.youtube.com/@jpter78)

@@ -31,7 +31,7 @@ async function verify(latest) {
   assert.equal(elem('files').children.length, 0);
   elem('language').listener();
   assert.match(elem('release-status').textContent, /no stable release/);
-  const base = 'https://github.com/r1b2d1n2-glitch/pokessocer_port/releases/download/v1.0.0/';
+  const base = 'https://github.com/r1b2d1n2-glitch/pokesocer_port/releases/download/v1.0.0/';
   elem = await verify({ok:true,json:async()=>({tag_name:'v1.0.0',published_at:'2026-12-05',body:'Cambios',assets:[
     {name:'Windows.zip',browser_download_url:base+'Windows.zip',download_count:1},
     {name:'Linux.AppImage',browser_download_url:base+'Linux.AppImage',download_count:2},

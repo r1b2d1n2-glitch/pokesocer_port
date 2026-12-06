@@ -1,6 +1,6 @@
 "use strict";
 
-const repository = "r1b2d1n2-glitch/pokessocer_port";
+const repository = "r1b2d1n2-glitch/pokesocer_port";
 const api = `https://api.github.com/repos/${repository}`;
 const status = document.getElementById("release-status");
 const files = document.getElementById("files");
